@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-groq
+PyGithub
+python-dotenv
+neo4j
+websockets
